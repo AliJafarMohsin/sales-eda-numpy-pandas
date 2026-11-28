@@ -11,8 +11,6 @@ An **Exploratory Data Analysis (EDA)** project built using **Python (`NumPy` & `
 ## Repository Structure
 ```text
 python-sales-eda-analysis/
-├── data/
-│   └── cleaned_sales_eda.csv
-├── src/
-│   └── sales_eda.py
+├── cleaned_sales_eda.csv
+├── sales_eda.py
 └── README.md
